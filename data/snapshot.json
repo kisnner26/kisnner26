@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "merged": 21,
  "projects": [
   "AltSign",
@@ -13,8 +13,8 @@
   "sistema-evaluaciones",
   "swift-llm-kit"
  ],
- "downloads": 1412,
- "total": 7570,
+ "downloads": 1413,
+ "total": 7620,
  "weeks": [
   0,
   0,
@@ -45,8 +45,8 @@
   35,
   0,
   1,
-  49,
-  58,
+  48,
+  57,
   72,
   0,
   1,
@@ -68,13 +68,12 @@
   1481,
   1093,
   841,
-  2
+  54
  ],
  "first": "2025-11-30",
- "streak": 29,
+ "streak": 30,
  "best_day": 666,
  "last_days": [
-  514,
   317,
   59,
   1,
@@ -101,6 +100,7 @@
   209,
   51,
   30,
-  2
+  45,
+  9
  ]
 }
